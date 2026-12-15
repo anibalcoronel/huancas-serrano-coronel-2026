@@ -12,7 +12,7 @@ close all;
 % ===========================
 % Scenario A
 % ===========================
-exampleunoERA
+exampleunoERAedited
 
 clear; 
 clc; 
